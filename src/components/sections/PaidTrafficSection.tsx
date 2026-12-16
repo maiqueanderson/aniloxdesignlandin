@@ -35,14 +35,15 @@ export default function PaidTrafficSection() {
                         <h3 className="text-2xl font-bold text-white mb-2 font-heading">Plano Básico</h3>
                         <p className="text-gray-400 mb-6">Manutenção estratégica da sua presença on-line e captação base.</p>
                         <div className="mb-8">
-                            <span className="text-4xl font-bold">R$ 119,90</span><span className="text-gray-400">/mês</span>
+                            <span className="text-4xl font-bold">R$ 149,90</span><span className="text-gray-400">/mês</span>
                         </div>
                         <ul className="space-y-4 mb-8 flex-grow">
                             <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">8 artes estáticas para Feed</span></li>
                             <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">8 artes adaptadas para Stories</span></li>
-                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Automação do calendário de postagens</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">8 fotos por mês postadas com legendas</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Postagens programadas</span></li>
                             <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Gerenciamento de Campanhas (Tráfego Pago)</span></li>
-                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Relatório Mensal de Métricas</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Relatório mensal simples</span></li>
                         </ul>
                         <Link href="https://api.whatsapp.com/send?phone=5571997284970&text=Ol%C3%A1%2C+gostaria+de+saber+mais+detalhes+sobre+o+plano+b%C3%A1sico+de+Marketing+Digital+da+Anilox+Design." className="w-full block text-center bg-gray-700 hover:bg-gray-600 text-white py-3 rounded-xl font-medium transition">
                             Selecionar Básico
@@ -66,14 +67,16 @@ export default function PaidTrafficSection() {
                         <h3 className="text-2xl font-bold text-white mb-2 font-heading">Plano Profissional</h3>
                         <p className="text-purple-200 mb-6">Agressividade de mercado, foco máximo em engajamento e retenção.</p>
                         <div className="mb-8">
-                            <span className="text-4xl font-bold">R$ 169,90</span><span className="text-purple-200">/mês</span>
+                            <span className="text-4xl font-bold">R$ 199,00</span><span className="text-purple-200">/mês</span>
                         </div>
                         <ul className="space-y-4 mb-8 flex-grow">
                             <li className="flex items-start"><Star className="text-yellow-400 mt-1 mr-3 w-5 h-5 flex-shrink-0 fill-yellow-400" /><span className="text-gray-100 font-medium">Tudo do Plano Básico, mais:</span></li>
-                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300"><strong>1 Reel editado</strong> c/ Inteligência Artificial</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300"><strong>2 Reels editados</strong> c/ Inteligência Artificial</span></li>
                             <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300"><strong>1 Post Carrossel</strong> (Aumenta a retenção)</span></li>
-                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Tratamento avançado de <strong>12 fotografias reais</strong></span></li>
-                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Copywriting avançado para conversão</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300"><strong>12 fotos por mês</strong> postadas com legenda e tratamento caprichado</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Textos de venda mais trabalhados</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Landing page com hospedagem gratuita</span></li>
+                            <li className="flex items-start"><Check className="text-anilox-light mt-1 mr-3 w-5 h-5 flex-shrink-0" /><span className="text-gray-300">Presença no Google</span></li>
                         </ul>
                         <Link href="https://api.whatsapp.com/send?phone=5571997284970&text=Ol%C3%A1%2C+tenho+interesse+em+saber+mais+detalhes+sobre+o+plano+profissional+de+Marketing+Digital+da+Anilox+Design" className="w-full block text-center bg-white text-anilox-dark hover:bg-gray-100 py-3 rounded-xl font-bold transition shadow-lg">
                             Selecionar Profissional

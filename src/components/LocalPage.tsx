@@ -56,8 +56,8 @@ export default function LocalPage({ c }: { c: LocalContent }) {
           </div>
           <aside className="h-fit rounded-3xl bg-paper p-8 text-anilox lg:sticky lg:top-24">
             <h2 className="display-xl text-2xl">Planos da Anilox</h2>
-            <p className="mt-4 font-light"><strong>Básico — R$ 149,90/mês</strong><br />12 fotos/mês postadas com legendas, artes, calendário, tráfego pago e relatório mensal.</p>
-            <p className="mt-4 font-light"><strong>Profissional — R$ 199,00/mês</strong><br />Tudo do Básico + landing page com hospedagem gratuita, presença no Google, Reel e carrossel.</p>
+            <p className="mt-4 font-light"><strong>Básico — R$ 149,90/mês</strong><br />8 posts pro feed, 8 artes pra Stories, 8 fotos/mês postadas com legendas, postagens programadas, tráfego pago e relatório mensal simples.</p>
+            <p className="mt-4 font-light"><strong>Profissional — R$ 199,00/mês</strong><br />Tudo do Básico + 2 Reels editados com IA, 1 carrossel, 12 fotos/mês com legenda e tratamento caprichado, textos de venda mais trabalhados, landing page com hospedagem gratuita e presença no Google.</p>
             <ul className="mt-6 space-y-2.5 font-light">
               {c.bullets.map((b) => <li key={b} className="flex gap-2.5"><Check className="mt-0.5 h-5 w-5 shrink-0 text-vivid" />{b}</li>)}
             </ul>

@@ -415,7 +415,7 @@ export default function Site() {
                   <p className="mt-3 font-light text-paper/80">Presença profissional constante e captação base para o seu negócio.</p>
                   <p className="mt-8"><span className="font-display text-6xl font-semibold">R$ 149,90</span><span className="text-paper/70">/mês</span></p>
                   <ul className="mt-8 flex-1 space-y-3.5 font-light">
-                    {["12 fotos por mês postadas com legendas (fotos enviadas por você)", "Artes para feed e stories com a identidade da sua marca", "Calendário de postagens organizado e agendado", "Gerenciamento de campanhas de tráfego pago", "Relatório mensal de métricas"].map((f) => (
+                    {["8 posts prontos para o feed", "8 artes para Stories", "8 fotos por mês postadas com legendas (fotos enviadas por você)", "Postagens programadas", "Gerenciamento de campanhas de tráfego pago", "Relatório mensal simples"].map((f) => (
                       <li key={f} className="flex gap-3"><Check className="mt-0.5 h-5 w-5 shrink-0 text-lilac" />{f}</li>
                     ))}
                   </ul>
@@ -428,7 +428,7 @@ export default function Site() {
                   <p className="mt-3 font-light text-anilox/80">Para quem quer ser encontrado no Instagram <em>e</em> no Google.</p>
                   <p className="mt-8"><span className="font-display text-6xl font-semibold">R$ 199,00</span><span className="text-anilox/70">/mês</span></p>
                   <ul className="mt-8 flex-1 space-y-3.5 font-light">
-                    {["Tudo do Plano Básico", "Landing page com hospedagem gratuita", "Presença estruturada no Google (site no Google)", "1 Reel editado por mês", "1 post carrossel por mês", "Copywriting avançado para conversão"].map((f) => (
+                    {["Tudo do Plano Básico", "2 Reels editados com IA por mês", "1 post carrossel por mês", "12 fotos por mês postadas com legenda e tratamento caprichado", "Textos de venda mais trabalhados", "Landing page com hospedagem gratuita", "Presença estruturada no Google (site no Google)"].map((f) => (
                       <li key={f} className="flex gap-3"><Check className="mt-0.5 h-5 w-5 shrink-0 text-vivid" />{f}</li>
                     ))}
                   </ul>

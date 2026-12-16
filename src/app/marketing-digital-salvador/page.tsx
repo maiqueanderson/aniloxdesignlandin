@@ -22,7 +22,7 @@ export default function Page() {
     faq: [
       { q: "A Anilox atende empresas de Salvador mesmo sendo de Lauro de Freitas?", a: "Sim. O atendimento é online, pelo WhatsApp (71) 99728-4970, de segunda a sexta das 8h às 17h, e as campanhas são segmentadas para os bairros de Salvador que você atende." },
       { q: "Quanto custa marketing digital em Salvador?", a: "Na Anilox Design, os planos mensais custam R$ 149,90 (Básico) e R$ 199,00 (Profissional), sem contrato longo. A verba de anúncios é paga direto à Meta/Instagram." },
-      { q: "Quais serviços estão inclusos?", a: "Gestão de redes sociais, artes e legendas, calendário de postagens, gerenciamento de tráfego pago e relatório mensal. No Profissional: landing page com hospedagem, presença no Google, Reel e carrossel." },
+      { q: "Quais serviços estão inclusos?", a: "Gestão de redes sociais, artes e legendas, calendário de postagens, gerenciamento de tráfego pago e relatório mensal. No Profissional: 2 Reels editados com IA, 1 carrossel, 12 fotos/mês com legenda e tratamento caprichado, landing page com hospedagem gratuita e presença no Google." },
     ],
     waText: "Olá! Tenho um negócio em Salvador e quero saber mais sobre os planos da Anilox Design.",
   }} />;
