@@ -20,9 +20,11 @@ body { background: var(--color-ink); color: var(--color-paper); font-family: var
 .font-display { font-family: var(--font-display); }
 .display-xl { font-family: var(--font-display); font-weight: 600; text-transform: uppercase; line-height: .92; letter-spacing: -.015em; }
 .eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; border-radius: 999px; font-weight: 700; transition: transform .35s cubic-bezier(.14,.21,.31,.98), background .35s, color .35s; }
-.btn:hover { transform: translateY(-2px) scale(1.02); }
-.btn:active { transform: scale(.98); }
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; border-radius: 999px; font-weight: 700; transition: transform .35s cubic-bezier(.14,.21,.31,.98), background .35s, color .35s; }
+  .btn:hover { transform: translateY(-2px) scale(1.02); }
+  .btn:active { transform: scale(.98); }
+}
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #c4a7e8; outline-offset: 3px; }
 .hero-mask-bg {
   background:
