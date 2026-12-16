@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s | Anilox Design",
   },
   description:
-    "Anilox Design: agência de marketing digital e design gráfico em Lauro de Freitas/BA. Gestão de redes sociais, tráfego pago, identidade visual e sites para negócios de Lauro, Salvador e região. Planos a partir de R$ 149,90/mês, sem contrato longo.",
+    "Anilox Design: há mais de 10 anos, agência de marketing digital e design gráfico em Lauro de Freitas/BA. Gestão de redes sociais, tráfego pago, identidade visual e sites para negócios de Lauro, Salvador e região. Planos a partir de R$ 149,90/mês, sem contrato longo.",
   keywords: [
     "agência de marketing digital Lauro de Freitas",
     "marketing digital Salvador",
@@ -51,7 +51,7 @@ const schema = {
       "@id": `${SITE}/#agencia`,
       name: "Anilox Design",
       description:
-        "Agência de marketing digital e design gráfico em Lauro de Freitas/BA: gestão de redes sociais, tráfego pago, identidade visual, landing pages e sites.",
+        "Há mais de 10 anos, agência de marketing digital e design gráfico em Lauro de Freitas/BA: gestão de redes sociais, tráfego pago, identidade visual, landing pages e sites.",
       url: SITE,
       telephone: "+55-71-99728-4970",
       priceRange: "R$ 149,90–R$ 199,00/mês",

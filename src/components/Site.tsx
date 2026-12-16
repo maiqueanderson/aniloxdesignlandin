@@ -32,6 +32,40 @@ const SEGMENTS = [
 ];
 
 
+const CLIENTS = [
+  {
+    name: "Sítio João de Barro",
+    segment: "Espaço de lazer e eventos · Humildes, Feira de Santana/BA",
+    stat: "17,5 mil",
+    statLabel: "seguidores no Instagram",
+    desc: "Day use, hospedagem e eventos com agenda disputada: conteúdo que enche o fim de semana e leva a reserva para o WhatsApp.",
+    hue: "from-[#7a5ea3] to-[#24123f]",
+    links: [{ handle: "@sitiojoaodebarrofsa", url: "https://www.instagram.com/sitiojoaodebarrofsa/" }],
+  },
+  {
+    name: "Ótica da Fábrica + Ótica Luiza",
+    segment: "Rede de óticas · 8 unidades no interior da Bahia",
+    stat: "7,2 mil",
+    statLabel: "seguidores somados nos 8 perfis",
+    desc: "Uma operação só de conteúdo para oito lojas — São Gonçalo dos Campos, Cachoeira, Terra Nova, Amélia Rodrigues, Inhambupe, Nova Soure e Humildes — com a mesma arte e a legenda de cada cidade.",
+    hue: "from-[#7e22ce] to-[#36235a]",
+    links: [
+      { handle: "@oticadafabrica.cachoeira", url: "https://www.instagram.com/oticadafabrica.cachoeira/" },
+      { handle: "@oticadafabrica.inh", url: "https://www.instagram.com/oticadafabrica.inh/" },
+      { handle: "@oticaluiza.humildes", url: "https://www.instagram.com/oticaluiza.humildes/" },
+    ],
+  },
+  {
+    name: "Algarobas Pousada e Park",
+    segment: "Pousada e parque aquático · Iraquara, Chapada Diamantina/BA",
+    stat: "4,3 mil",
+    statLabel: "seguidores no Instagram",
+    desc: "Conteúdo estático e legendas que vendem a experiência da Chapada e transformam seguidor em hóspede.",
+    hue: "from-[#9b6dd6] to-[#4c1d95]",
+    links: [{ handle: "@algarobaspark", url: "https://www.instagram.com/algarobaspark/" }],
+  },
+];
+
 function Lines({ lines, className = "" }: { lines: React.ReactNode[]; className?: string }) {
   return (
     <span className={className}>
@@ -129,7 +163,7 @@ export default function Site() {
     else el.scrollIntoView({ behavior: "smooth" });
   };
 
-  const nav = [["#servicos", "Serviços"], ["#segmentos", "Segmentos"], ["#planos", "Planos"], ["#processo", "Como funciona"], ["#faq", "Dúvidas"]] as const;
+  const nav = [["#servicos", "Serviços"], ["#clientes", "Clientes"], ["#planos", "Planos"], ["#processo", "Como funciona"], ["#faq", "Dúvidas"]] as const;
 
   return (
     <div ref={root} className="bg-ink text-paper">
@@ -242,7 +276,7 @@ export default function Site() {
           </h2>
           <div className="mt-14 grid gap-10 md:grid-cols-3">
             {[
-              ["O que fazemos", "Gestão de redes sociais, tráfego pago, design e sites — uma infraestrutura de marketing voltada para conversão, não para vaidade."],
+              ["O que fazemos", "Há mais de 10 anos, gestão de redes sociais, tráfego pago, design e sites — uma infraestrutura de marketing voltada para conversão, não para vaidade."],
               ["Para quem", "Lojas, óticas, pousadas, restaurantes, clínicas e prestadores de serviço que precisam ser encontrados por quem quer comprar."],
               ["Como cobramos", "Preço aberto no site, sem contrato longo: Básico R$ 149,90/mês e Profissional R$ 199,00/mês. A verba de anúncios vai direto à Meta."],
             ].map(([t, d]) => (
@@ -313,6 +347,50 @@ export default function Site() {
               </article>
             ))}
           </div>
+        </section>
+
+        {/* CLIENTES — PROVA SOCIAL */}
+        <section id="clientes" data-header="dark" className="grain relative z-10 overflow-hidden bg-ink px-5 py-24 md:px-10 md:py-32">
+          <p className="eyebrow text-lilac" data-fade>Prova social</p>
+          <h2 data-lines className="display-xl mt-6 max-w-5xl text-[11vw] leading-[1.02] sm:text-6xl lg:text-[80px]">
+            <Lines lines={[<>Quem já confia,</>, <>aparece <span className="text-lilac">no feed.</span></>]} />
+          </h2>
+          <div className="mt-10 flex flex-wrap items-end gap-x-12 gap-y-6">
+            <p data-fade className="max-w-2xl text-lg font-light leading-relaxed text-paper/85">
+              Não precisa acreditar na gente: entra no Instagram dos nossos clientes e vê o trabalho acontecendo, toda semana.
+            </p>
+            <p data-fade className="flex items-baseline gap-3">
+              <span className="display-xl text-6xl text-lilac lg:text-7xl">10+</span>
+              <span className="max-w-[10rem] text-sm font-light uppercase tracking-widest text-paper/70">anos de estrada em design e publicidade</span>
+            </p>
+          </div>
+          <div className="mt-14 grid gap-5 lg:grid-cols-3">
+            {CLIENTS.map((c, i) => (
+              <article key={c.name} data-fade className={`card-hover group relative flex flex-col overflow-hidden rounded-3xl bg-anilox text-paper ${i === 1 ? "lg:mt-12" : ""}`}>
+                <div className={`card-art absolute inset-0 bg-gradient-to-br ${c.hue}`} />
+                <div className="grain absolute inset-0" />
+                <div className="relative flex flex-1 flex-col p-7 lg:p-8">
+                  <p className="text-xs font-bold uppercase tracking-[.25em] text-mist/80">{c.segment}</p>
+                  <h3 className="display-xl mt-4 text-3xl leading-tight">{c.name}</h3>
+                  <p className="mt-6 flex items-baseline gap-2">
+                    <span className="font-display text-5xl font-semibold">{c.stat}</span>
+                    <span className="text-sm font-light text-paper/80">{c.statLabel}</span>
+                  </p>
+                  <p className="mt-4 flex-1 font-light leading-relaxed text-paper/85">{c.desc}</p>
+                  <div className="mt-7 flex flex-wrap gap-2">
+                    {c.links.map((l) => (
+                      <a key={l.handle} href={l.url} target="_blank" rel="noopener noreferrer"
+                        aria-label={`Ver o Instagram de ${c.name}: ${l.handle}`}
+                        className="inline-flex items-center gap-1.5 rounded-full border border-paper/40 px-4 py-2 text-sm font-semibold transition hover:bg-paper hover:text-anilox">
+                        {l.handle} <ArrowUpRight className="h-4 w-4" />
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p data-fade className="mt-8 text-sm font-light text-paper/60">Seguidores conferidos no Instagram em dezembro de 2026. Nas óticas, mostramos os perfis mais fortes da rede — são 8 unidades no total.</p>
         </section>
 
         {/* PLANOS */}
