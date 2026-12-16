@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a5ea3"/><stop offset=".55" stop-color="#36235a"/><stop offset="1" stop-color="#7e22ce"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#170a2b"/>
+  <rect width="1200" height="630" fill="url(#g)" opacity=".85"/>
+  <text x="80" y="250" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="700" letter-spacing="-4" fill="#faf8fc">ANILOX</text>
+  <text x="84" y="340" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="600" fill="#ede6f7">Marketing digital em Lauro de Freitas/BA</text>
+  <text x="84" y="410" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#faf8fc" opacity=".85">Muito além de posts bonitos. Planos a partir de R$ 149,90/mês</text>
+  <text x="84" y="540" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#faf8fc" opacity=".7">www.aniloxdesign.com.br · (71) 99728-4970</text>
+</svg>
