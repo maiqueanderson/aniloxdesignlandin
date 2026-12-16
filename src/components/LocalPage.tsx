@@ -23,11 +23,14 @@ export default function LocalPage({ c }: { c: LocalContent }) {
   return (
     <div className="min-h-screen bg-ink text-paper">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <header className="mx-auto flex h-[72px] max-w-[1200px] items-center justify-between px-5 md:px-10">
-        <Link href="/" aria-label="Anilox Design — página inicial">
-          <Image src={logo} alt="Anilox Design & Publicidade" className="logo-white h-9 w-auto object-contain" />
+      <header className="mx-auto flex h-[72px] max-w-[1200px] items-center justify-between gap-4 px-5 md:px-10">
+        <Link href="/" aria-label="Anilox Design — página inicial" className="shrink-0">
+          <Image src={logo} alt="Anilox Design & Publicidade" className="logo-white h-8 w-auto object-contain sm:h-9" />
         </Link>
-        <a href={wa} target="_blank" rel="noopener noreferrer" className="btn bg-paper px-6 py-3 text-sm text-anilox hover:bg-mist">
+        <a href={wa} target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" className="btn h-12 w-12 shrink-0 bg-paper text-anilox hover:bg-mist md:hidden">
+          <MessageCircle className="h-5 w-5" />
+        </a>
+        <a href={wa} target="_blank" rel="noopener noreferrer" className="btn hidden shrink-0 bg-paper px-6 py-3 text-sm text-anilox hover:bg-mist md:inline-flex">
           <MessageCircle className="h-4 w-4" /> WhatsApp
         </a>
       </header>

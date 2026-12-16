@@ -135,14 +135,20 @@ export default function Site() {
     <div ref={root} className="bg-ink text-paper">
       {/* Header */}
       <header className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${headerDark ? "text-paper" : "text-anilox"}`}>
-        <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between px-5 md:px-10">
-          <a href="#topo" onClick={go("#topo")} aria-label="Anilox Design — voltar ao topo">
-            <Image src={logo} alt="Anilox Design & Publicidade" className={`h-9 w-auto object-contain md:h-10 ${headerDark ? "logo-white" : "logo-dark"}`} priority />
+        <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between gap-4 px-5 md:px-10">
+          <a href="#topo" onClick={go("#topo")} aria-label="Anilox Design — voltar ao topo" className="shrink-0">
+            <Image src={logo} alt="Anilox Design & Publicidade" className={`h-8 w-auto object-contain sm:h-9 md:h-10 ${headerDark ? "logo-white" : "logo-dark"}`} priority />
           </a>
-          <div className="flex items-center gap-3">
+          <div className="flex shrink-0 items-center gap-2.5 md:gap-3">
+            {/* Mobile: CTA compacto só com ícone, para não espremer a logo */}
+            <a href={wa("Olá! Vim pelo site da Anilox Design e quero saber mais sobre os planos de marketing digital.")}
+              target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"
+              className={`btn h-12 w-12 md:hidden ${headerDark ? "bg-paper text-anilox hover:bg-mist" : "bg-anilox text-paper hover:bg-vivid"}`}>
+              <MessageCircle className="h-5 w-5" />
+            </a>
             <a href={wa("Olá! Vim pelo site da Anilox Design e quero saber mais sobre os planos de marketing digital.")}
               target="_blank" rel="noopener noreferrer"
-              className={`btn hidden px-6 py-3 text-sm sm:inline-flex ${headerDark ? "bg-paper text-anilox hover:bg-mist" : "bg-anilox text-paper hover:bg-vivid"}`}>
+              className={`btn hidden px-6 py-3 text-sm md:inline-flex ${headerDark ? "bg-paper text-anilox hover:bg-mist" : "bg-anilox text-paper hover:bg-vivid"}`}>
               <MessageCircle className="h-4 w-4" /> Falar no WhatsApp
             </a>
             <button onClick={() => setMenu(true)} aria-label="Abrir menu" aria-expanded={menu}
