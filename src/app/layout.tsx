@@ -41,6 +41,7 @@ export const metadata: Metadata = {
     images: ["/og.svg"],
   },
   robots: { index: true, follow: true },
+  verification: { google: "3-MUZJ7RevzJWOuG7W5J5Qm3V6RagMx8Gc40zSEdgqo" },
 };
 
 const schema = {
